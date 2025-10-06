@@ -1,11 +1,9 @@
 # Minu-portfoolio
-Tere tulemast! Siin lehel leiad minu UX/UI prototüübid (loodud Figma abil) ning veebiarenduse projektid, mis olen loonud koolituse ja iseseisva töö käigus.
+Tere tulemast! Siin lehel leiad minu UI prototüübi (loodud Figma abil) ning veebiarenduse projektid, mis olen loonud koolituse ja iseseisva töö käigus.
 
 - ## 🎨 UX/UI prototüübid
-- Kodulehe prototüüp – desktop ja mobiilivaade, loodud Figma abil. Kasutasin auto layout’i ja responsive disaini põhimõtteid.  
-  🔗 [Vaata prototüüpi Figmas] (https://www.figma.com/design/DpBotEP5tBrcHL6FsEX3ZH/L%C3%B5put%C3%B6%C3%B6---Hollivuud?node-id=0-1&t=RRduO1ElVl93vnuc-1)
-
-- Kasutajateekond ja wireframe’id – kujundatud ligipääsetavust ja kasutajamugavust silmas pidades.
+- Kodulehe prototüüp – desktopvaade, loodud Figma abil.  
+  🔗 [Vaata prototüüpi Figmas] (https://www.figma.com/proto/DpBotEP5tBrcHL6FsEX3ZH/L%C3%B5put%C3%B6%C3%B6---Hollivuud?node-id=3-185&p=f&t=lKmGhpQYE3soodJa-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A185)
 
 ## 💻 Veebiarendusprojektid
 - Responsive portfoolioleht – HTML/CSS, mobile-first disain, meedia päringud.
